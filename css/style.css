@@ -2379,6 +2379,16 @@ button {
     row-gap: 40px;
   }
 
+  #hero .shape {
+    width: 130px;
+    height: 130px;
+    position: absolute;
+    bottom: -60px;
+    left: 250px;
+    rotate: 45deg;
+    background-color: #e9e591;
+  }
+
   #hero .container .LSide .controls button {
     font-size: 20px;
     width: calc(50% - 10px);
