@@ -963,6 +963,7 @@ button {
 #community .container {
   padding: 70px 0;
   display: flex;
+  flex-wrap: wrap;
   flex-direction: column;
   row-gap: 70px;
 }
@@ -986,13 +987,14 @@ button {
   width: 125px;
   height: 10px;
   bottom: -50px;
-  left: 45%;
+  left: calc(50% - 62.5px);
   position: absolute;
   background-color: black;
 }
 
 #community .container .content {
   display: flex;
+  flex-wrap: wrap;
   column-gap: 60px;
 }
 
@@ -1534,6 +1536,143 @@ button {
     padding: 3px 8px;
     font-size: 11px;
   }
+  #community .container .header h2 {
+    font-size: 42px;
+  }
+  #community .container .header span {
+    font-size: 18px;
+  }
+  #community .container .header h2::after {
+    width: 110px;
+    height: 8px;
+  }
+
+  #community .container .content {
+    flex-direction: column;
+  }
+
+  #community .container .content .LSide {
+    width: 100%;
+  }
+  #community .container .content .RSide {
+    width: 100%;
+  }
+
+  #community .container .content .LSide .title h3 {
+    font-size: 32px;
+  }
+
+  #community .container .content .LSide .LSide-card {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  #community .container .content .LSide .benifits {
+    font-size: 18px;
+  }
+  #community .container .content .LSide .benifits .benifit {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  #community .container .content .LSide .benifits .benifit .logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  #community .container .content .LSide button {
+    font-size: 21px;
+    padding: 20px 30px;
+    margin-bottom: 60px;
+  }
+
+  #community .container .content .RSide .RSide-card h3 {
+    font-size: 26px;
+  }
+
+  #community .container .content .RSide .RSide-card .card p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .RSide-card .card .person .name-title .name {
+    font-size: 16px;
+  }
+  .RSide-card .card .person .name-title .title {
+    font-size: 12px;
+  }
+
+  #footer .container .content {
+    flex-direction: column;
+  }
+
+  #footer .container .content .about {
+    width: 100%;
+    margin-bottom: 80px;
+  }
+  #footer .container .content .categories {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+  #footer .container .content .newsletter {
+    width: 100%;
+  }
+
+  #footer .container .content .about .title .logo {
+    width: 55px;
+    height: 55px;
+    font-size: 22px;
+  }
+
+  #footer .container .content .about .title h3 {
+    font-size: 26px;
+  }
+
+  #footer .container .content .about p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  #footer .container .content .categories h4 {
+    font-size: 21px;
+  }
+
+  #footer .container .content .categories ul li {
+    font-size: 16px;
+  }
+
+  #footer .container .content .newsletter h4 {
+    font-size: 21px;
+  }
+  #footer .container .content .newsletter p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  #footer .container .content .newsletter input::placeholder {
+    font-size: 16px;
+  }
+
+  #footer .container .content .newsletter button.subscribe {
+    font-size: 16px;
+    padding: 15px 0;
+  }
+
+  #footer .container .copyrights-privacy {
+    text-align: center;
+  }
+
+  #footer .container .copyrights-privacy .copyrights {
+    font-size: 16px;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  #footer .container .copyrights-privacy .privacy {
+    justify-content: space-evenly;
+    font-size: 14px;
+    width: 100%;
+    align-self: center;
+  }
 }
 /*sm*/
 @media screen and (min-width: 640px) and (max-width: 768px) {
@@ -1783,6 +1922,143 @@ button {
     padding: 3px 8px;
     font-size: 11px;
   }
+
+  #community .container .header h2 {
+    font-size: 42px;
+  }
+  #community .container .header span {
+    font-size: 18px;
+  }
+  #community .container .header h2::after {
+    width: 110px;
+    height: 8px;
+  }
+
+  #community .container .content {
+    flex-direction: column;
+  }
+
+  #community .container .content .LSide {
+    width: 100%;
+  }
+  #community .container .content .RSide {
+    width: 100%;
+  }
+
+  #community .container .content .LSide .title h3 {
+    font-size: 32px;
+  }
+
+  #community .container .content .LSide .LSide-card {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  #community .container .content .LSide .benifits {
+    font-size: 18px;
+  }
+  #community .container .content .LSide .benifits .benifit {
+    font-size: 16px;
+  }
+
+  #community .container .content .LSide .benifits .benifit .logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  #community .container .content .LSide button {
+    font-size: 21px;
+    padding: 20px 30px;
+    margin-bottom: 50px;
+  }
+
+  #community .container .content .RSide .RSide-card h3 {
+    font-size: 26px;
+  }
+
+  #community .container .content .RSide .RSide-card .card p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .RSide-card .card .person .name-title .name {
+    font-size: 16px;
+  }
+  .RSide-card .card .person .name-title .title {
+    font-size: 12px;
+  }
+
+  #footer .container .content {
+    flex-direction: column;
+  }
+
+  #footer .container .content .about {
+    width: 100%;
+    margin-bottom: 80px;
+  }
+  #footer .container .content .categories {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+  #footer .container .content .newsletter {
+    width: 100%;
+  }
+
+  #footer .container .content .about .title .logo {
+    width: 55px;
+    height: 55px;
+    font-size: 22px;
+  }
+
+  #footer .container .content .about .title h3 {
+    font-size: 26px;
+  }
+
+  #footer .container .content .about p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  #footer .container .content .categories h4 {
+    font-size: 21px;
+  }
+
+  #footer .container .content .categories ul li {
+    font-size: 16px;
+  }
+
+  #footer .container .content .newsletter h4 {
+    font-size: 21px;
+  }
+  #footer .container .content .newsletter p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  #footer .container .content .newsletter input::placeholder {
+    font-size: 16px;
+  }
+
+  #footer .container .content .newsletter button.subscribe {
+    font-size: 16px;
+    padding: 15px 0;
+  }
+
+  #footer .container .copyrights-privacy {
+    text-align: center;
+  }
+
+  #footer .container .copyrights-privacy .copyrights {
+    font-size: 16px;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  #footer .container .copyrights-privacy .privacy {
+    justify-content: space-evenly;
+    font-size: 14px;
+    width: 80%;
+    margin: auto;
+  }
 }
 /*md*/
 @media screen and (min-width: 768px) and (max-width: 1024px) {
@@ -1993,6 +2269,92 @@ button {
   #authors .container .cards .card {
     width: 100%;
   }
+  #community .container .header h2 {
+    font-size: 48px;
+  }
+  #community .container .header span {
+    font-size: 20px;
+  }
+  #community .container .header h2::after {
+    height: 8px;
+  }
+
+  #community .container .content {
+    flex-direction: column;
+  }
+
+  #community .container .content .LSide {
+    width: 100%;
+  }
+  #community .container .content .RSide {
+    width: 100%;
+  }
+
+  #community .container .content .LSide .title h3 {
+    font-size: 36px;
+  }
+
+  #community .container .content .LSide .LSide-card {
+    font-size: 20px;
+    line-height: 33px;
+  }
+
+  #community .container .content .LSide .benifits {
+    font-size: 18px;
+  }
+  #community .container .content .LSide .benifits .benifit {
+    font-size: 18px;
+  }
+
+  #community .container .content .LSide button {
+    font-size: 24px;
+    margin-bottom: 50px;
+  }
+
+  #community .container .content .RSide .RSide-card h3 {
+    font-size: 30px;
+  }
+
+  #community .container .content .RSide .RSide-card .card p {
+    font-size: 18px;
+    line-height: 29px;
+  }
+
+  .RSide-card .card .person .name-title .name {
+    font-size: 18px;
+  }
+  .RSide-card .card .person .name-title .title {
+    font-size: 14px;
+  }
+
+  #footer .container .content {
+    gap: 30px;
+  }
+
+  #footer .container .content .about {
+    width: 100%;
+    margin-bottom: 80px;
+  }
+  #footer .container .content .categories {
+    width: calc(25% - 15px);
+  }
+  #footer .container .content .newsletter {
+    width: calc(75% - 15px);
+  }
+
+  #footer .container .copyrights-privacy {
+    text-align: center;
+  }
+
+  #footer .container .copyrights-privacy .copyrights {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  #footer .container .copyrights-privacy .privacy {
+    justify-content: space-evenly;
+    width: 80%;
+    margin: auto;
+  }
 }
 /*lg*/
 @media screen and (min-width: 1024px) and (max-width: 1280px) {
@@ -2039,6 +2401,20 @@ button {
 
   #authors .container .cards .card {
     width: calc(50% - 20px);
+  }
+
+  #footer .container .copyrights-privacy {
+    text-align: center;
+  }
+
+  #footer .container .copyrights-privacy .copyrights {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  #footer .container .copyrights-privacy .privacy {
+    justify-content: space-evenly;
+    width: 60%;
+    margin: auto;
   }
 }
 /*xl*/
