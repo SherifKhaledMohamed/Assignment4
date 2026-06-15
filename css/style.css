@@ -32,7 +32,7 @@ img {
 }
 
 .container {
-  width: 80%;
+  width: 65%;
   margin: auto;
 }
 
@@ -58,7 +58,7 @@ button {
 }
 
 #mobilemenu {
-  width: 50%;
+  width: 60%;
   height: 100vh;
   position: fixed;
   top: 0;
@@ -97,7 +97,7 @@ button {
 }
 
 #mobilemenu .menu span.menu {
-  font-size: 24px;
+  font-size: 18px;
   font-weight: 900;
 }
 
@@ -116,7 +116,7 @@ button {
 }
 
 #mobilemenu ul li a {
-  font-size: 20px;
+  font-size: 15px;
   font-weight: 700;
   color: black;
   transition:
@@ -138,7 +138,7 @@ button {
 }
 
 #mobilemenu .menu-sub a {
-  font-size: 18px;
+  font-size: 13.5px;
   font-weight: 700;
   color: black;
   background-color: #ffd15b;
@@ -171,7 +171,7 @@ button {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 80%;
+  width: 65%;
   background-color: white;
   z-index: 999;
 }
@@ -208,7 +208,8 @@ button {
 
 #hero .navbar .menu-lg .links {
   display: flex;
-  width: 60%;
+  min-width: 60%;
+  max-width: fit-content;
   justify-content: space-between;
   align-items: center;
 }
@@ -246,6 +247,7 @@ button {
 
 #hero .container {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
   margin-top: 150px;
@@ -318,6 +320,12 @@ button {
   font-weight: 500;
 }
 
+#hero .container .LSide .controls {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 20px;
+}
+
 #hero .container .LSide .controls button {
   padding: 20px 20px;
   transition:
@@ -336,7 +344,6 @@ button {
   background-color: black;
   border: 0;
   color: white;
-  margin-right: 10px;
   border: 4px solid black;
 }
 #hero .container .LSide .controls .intro {
@@ -384,33 +391,32 @@ button {
   font-weight: 700;
 }
 
-#hero .container::before {
+#hero::before {
   width: 130px;
   height: 130px;
   content: "";
   position: absolute;
-  top: -100px;
-  left: -100px;
+  top: 50px;
+  left: 50px;
   rotate: 10deg;
   background-color: #e5d877;
 }
-#hero .container::after {
+#hero::after {
   width: 100px;
   height: 100px;
   content: "";
   position: absolute;
-  top: 10px;
-  right: -80px;
+  top: 100px;
+  right: 50px;
   rotate: 45deg;
   background-color: #ffdc7d;
 }
 #hero .shape {
   width: 130px;
   height: 130px;
-  content: "";
   position: absolute;
-  bottom: 5px;
-  left: 460px;
+  bottom: 220px;
+  left: 600px;
   rotate: 45deg;
   background-color: #e9e591;
 }
@@ -1299,6 +1305,15 @@ button {
     display: none;
   }
 
+  #hero .navbar .title a {
+    font-size: 22.5px;
+  }
+
+  #hero .container {
+    flex-direction: column;
+    row-gap: 40px;
+  }
+
   #hero .container .LSide {
     width: 100%;
   }
@@ -1306,16 +1321,244 @@ button {
   #hero .container .RSide {
     width: 100%;
   }
+
+  .bk-span {
+    font-size: 10.5px;
+  }
+
+  #hero .container .LSide .title span {
+    font-size: 54px;
+  }
+
+  #hero .container .LSide .content p {
+    font-size: 18px;
+  }
+
+  #hero .container .LSide .controls button {
+    font-size: 15px;
+    width: calc(50% - 10px);
+    padding: 15px 20px;
+  }
+
+  #hero .container .RSide .content .image {
+    height: 300px;
+    rotate: 0deg;
+  }
+  #hero .container .RSide .content .featured {
+    padding: 5px 15px;
+    right: 0;
+  }
+  #hero .container .RSide .content .featured span {
+    font-size: 12px;
+  }
+
+  #hero::before {
+    width: 110px;
+    height: 110px;
+    top: 50px;
+  }
+  #hero::after {
+    width: 80px;
+    height: 80px;
+    top: 120px;
+    right: 70px;
+  }
+  #hero .shape {
+    display: none;
+  }
 }
 /*sm*/
-@media screen and (min-width: 640px) {
+@media screen and (min-width: 640px) and (max-width: 768px) {
+  .container {
+    width: 90%;
+  }
+  #hero .navbar {
+    width: 90%;
+  }
+  #hero .navbar .menu-sm {
+    display: flex;
+  }
+  #hero .navbar .menu-lg {
+    display: none;
+  }
+
+  #hero .navbar .title a {
+    font-size: 22.5px;
+  }
+
+  #hero .container {
+    flex-direction: column;
+    row-gap: 40px;
+  }
+
+  #hero .container .LSide {
+    width: 100%;
+  }
+
+  #hero .container .RSide {
+    width: 100%;
+  }
+
+  .bk-span {
+    font-size: 10.5px;
+  }
+
+  #hero .container .LSide .title span {
+    font-size: 54px;
+  }
+
+  #hero .container .LSide .content p {
+    font-size: 18px;
+  }
+
+  #hero .container .LSide .controls button {
+    font-size: 15px;
+    width: calc(50% - 10px);
+    padding: 15px 20px;
+  }
+
+  #hero .container .RSide .content .image {
+    height: 300px;
+    rotate: 0deg;
+  }
+  #hero .container .RSide .content .featured {
+    padding: 5px 15px;
+    right: 0;
+  }
+  #hero .container .RSide .content .featured span {
+    font-size: 12px;
+  }
+
+  #hero::before {
+    width: 110px;
+    height: 110px;
+    top: 50px;
+  }
+  #hero::after {
+    width: 80px;
+    height: 80px;
+    top: 120px;
+    right: 70px;
+  }
+  #hero .shape {
+    display: none;
+  }
 }
 /*md*/
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .container {
+    width: 90%;
+  }
+  #hero .navbar {
+    width: 90%;
+  }
+  #hero .navbar .menu-sm {
+    display: flex;
+  }
+  #hero .navbar .menu-lg {
+    display: none;
+  }
+
+  #hero .navbar .title a {
+    font-size: 30px;
+  }
+
+  #hero .container {
+    flex-direction: column;
+    row-gap: 40px;
+  }
+
+  #hero .container .LSide {
+    width: 100%;
+  }
+
+  #hero .container .RSide {
+    width: 100%;
+  }
+
+  .bk-span {
+    font-size: 14px;
+  }
+
+  #hero .container .LSide .title span {
+    font-size: 72px;
+  }
+
+  #hero .container .LSide .content p {
+    font-size: 24px;
+  }
+
+  #hero .container .LSide .controls button {
+    font-size: 20px;
+    width: calc(50% - 10px);
+    padding: 15px 20px;
+  }
+
+  #hero .container .RSide .content .image {
+    height: 400px;
+    rotate: 0deg;
+  }
+  #hero .container .RSide .content .featured {
+    padding: 10px 15px;
+    right: 0;
+  }
+  #hero .container .RSide .content .featured span {
+    font-size: 16px;
+  }
+
+  #hero::before {
+    width: 110px;
+    height: 110px;
+    top: 50px;
+  }
+  #hero::after {
+    width: 80px;
+    height: 80px;
+    top: 120px;
+    right: 70px;
+  }
+  #hero .shape {
+    display: none;
+  }
 }
 /*lg*/
-@media screen and (min-width: 1024px) {
+@media screen and (min-width: 1024px) and (max-width: 1280px) {
+  .container {
+    width: 90%;
+  }
+  #hero .navbar {
+    width: 90%;
+  }
+  #hero .navbar .menu-sm {
+    display: flex;
+  }
+  #hero .navbar .menu-lg {
+    display: none;
+  }
+
+  #hero .navbar .title a {
+    font-size: 30px;
+  }
+
+  #hero .container {
+    row-gap: 40px;
+  }
+
+  #hero .container .LSide .controls button {
+    font-size: 20px;
+    width: calc(50% - 10px);
+    padding: 20px 20px;
+  }
 }
 /*xl*/
 @media screen and (min-width: 1280px) {
+  .container {
+    max-width: calc(1280 * 90%);
+  }
+  #hero .navbar {
+    max-width: calc(1280 * 90%);
+  }
+  #hero .shape {
+    left: 420px;
+  }
 }
